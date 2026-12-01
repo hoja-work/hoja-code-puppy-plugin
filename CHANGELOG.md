@@ -3,6 +3,15 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2026-12-01
+
+### Fixed
+
+- Works against Hoja after the ADR-007 deploy, which deleted the `issue*` GraphQL names and `hoja_issue*` MCP tools
+  and renamed initiatives to goals. Requires `pydantic-ai-hoja>=0.3.0` (runtime bundle hoja-claude-plugin 0.9.2,
+  Trebol `fbb4c585`): publication uses `tasks`/`task`/`taskCreate`/`taskUpdate`, and the gate exempts the hosted
+  `hoja_task*`/`hoja_goal*` read tools.
+
 ## [0.1.0] - 2026-11-23
 
 ### Added

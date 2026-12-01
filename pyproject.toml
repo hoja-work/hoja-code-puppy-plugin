@@ -19,7 +19,7 @@ classifiers = [
     "Topic :: Software Development",
     "Typing :: Typed",
 ]
-dependencies = ["pydantic-ai-hoja>=0.1.0"]
+dependencies = ["pydantic-ai-hoja>=0.3.0"]
 
 [project.optional-dependencies]
 # Code Puppy is the host: install this plugin into its environment rather than pulling it in here.
