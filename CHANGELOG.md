@@ -3,6 +3,14 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-01
+
+### Fixed
+
+- Requires `pydantic-ai-hoja>=0.3.1` (runtime bundle hoja-claude-plugin 0.9.3, Trebol `1bc00640`), which sends only
+  the ADR-007 P8 `taskId` names and never the temporary `issueId` compatibility aliases: comments, trace attachment,
+  upload completion, and hosted tool calls (a model-sent `issueId` is forwarded as `taskId`).
+
 ## [0.2.0] - 2026-12-01
 
 ### Fixed
