@@ -3,6 +3,14 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-02
+
+### Changed
+
+- Requires `pydantic-ai-hoja>=0.4.0` (runtime bundle hoja-claude-plugin 0.10.0, Trebol `a2a445ea`), which files a
+  task and its completion comment with a brief the Hoja app lays out, and retries without it on a server that does
+  not accept one.
+
 ## [0.2.1] - 2026-12-01
 
 ### Fixed
